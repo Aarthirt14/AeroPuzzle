@@ -1,0 +1,22 @@
+{
+  "name": "aeropuzzle-reddit",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "devvit playtest",
+    "test": "node --test puzzle.test.mjs",
+    "launch": "npm run build && devvit upload && devvit publish"
+  },
+  "dependencies": {
+    "@devvit/web": "^0.15.3",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "devvit": "^0.15.3",
+    "esbuild": "^0.25.0"
+  },
+  "engines": {
+    "node": ">=24.18.0"
+  }
+}
